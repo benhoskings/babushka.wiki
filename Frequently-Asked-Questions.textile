@@ -1,5 +1,3 @@
-More accurately, they I asked Ben these questions, so maybe you wanted to know as well
-
 h2. How do I find the latest version of a gem insatlled?
 
 GemHelper.has?('rails')
