@@ -7,4 +7,5 @@ What system/version/release am I on?
 
 host.system_str => 'linux'
 host.flavour_str => 'ubuntu'
-host.name_str => 'hardy'
+host.name => 'hardy'
+host.name_str => 'Hardy Heron'
