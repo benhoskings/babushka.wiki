@@ -2,3 +2,9 @@ More accurately, they I asked Ben these questions, so maybe you wanted to know a
 
 How do I find the latest version of a gem insatlled?
 GemHelper.has?('rails')
+
+What system/version/release am I on?
+
+host.system_str => 'linux'
+host.flavour_str => 'ubuntu'
+host.name_str => 'hardy'
