@@ -1,11 +1,12 @@
 More accurately, they I asked Ben these questions, so maybe you wanted to know as well
 
-How do I find the latest version of a gem insatlled?
+h2. How do I find the latest version of a gem insatlled?
+
 GemHelper.has?('rails')
 
-What system/version/release am I on?
+h2. What system/version/release am I on?
 
-host.system_str => 'linux'
-host.flavour_str => 'ubuntu'
-host.name => 'hardy'
-host.name_str => 'Hardy Heron'
+*host.system_str* => 'linux'
+*host.flavour_str* => 'ubuntu'
+*host.name* => 'hardy'
+*host.name_str* => 'Hardy Heron'
