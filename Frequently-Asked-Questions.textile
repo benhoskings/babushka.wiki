@@ -1,4 +1,4 @@
-h2. How do I find the latest version of a gem insatlled?
+h2. How do I find the latest version of a gem installed?
 
 GemHelper.has?('rails')
 
