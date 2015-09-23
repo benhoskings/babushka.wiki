@@ -8,3 +8,14 @@ h2. What system/version/release am I on?
 *host.flavour_str* => 'ubuntu'
 *host.name* => 'hardy'
 *host.name_str* => 'Hardy Heron'
+
+h2. How to determine if a rendered file has changed?
+
+Sometimes you have a dep that "represents" a specific file. You can use "Inkan":https://github.com/pat/inkan for this like so:
+
+```ruby
+dep 'file must be present' do
+  met? { Inkan.legitimate? '/path/to/some/file' }
+  meet { render_erb files/source, :to => '/path/to/some/file' }
+end
+```
