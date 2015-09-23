@@ -19,3 +19,15 @@ dep 'file must be unchanged' do
   meet { render_erb files/source, :to => '/path/to/some/file' }
 end
 ```
+
+
+h2. What can I do if my script can't cope with some situation
+
+You can define something `unmeetable` like so:
+
+```ruby
+dep 'no can do' do
+  setup {
+    unmeetable! "This dep has to be run as root." unless shell('whoami') == 'root'
+  }
+end
