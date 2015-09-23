@@ -14,7 +14,7 @@ h2. How to determine if a rendered file has changed?
 Sometimes you have a dep that "represents" a specific file. You can use "Inkan":https://github.com/pat/inkan for this like so:
 
 ```ruby
-dep 'file must be present' do
+dep 'file must be unchanged' do
   met? { Inkan.legitimate? '/path/to/some/file' }
   meet { render_erb files/source, :to => '/path/to/some/file' }
 end
